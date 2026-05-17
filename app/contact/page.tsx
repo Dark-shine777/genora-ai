@@ -2,6 +2,8 @@
 
 import { useState } from 'react'
 
+import Navbar from '@/components/Navbar'
+
 export default function ContactPage() {
   const [sent, setSent] = useState(false)
 
@@ -13,7 +15,9 @@ export default function ContactPage() {
 
   return (
     <main className="min-h-screen bg-[#050505] px-6 py-20 text-white">
-      <div className="mx-auto max-w-4xl">
+      <Navbar />
+
+      <div className="mx-auto mt-24 max-w-4xl">
         <div className="rounded-[40px] border border-white/[0.05] bg-white/[0.03] p-10 backdrop-blur-xl">
           <div className="text-center">
             <div className="inline-flex rounded-full border border-white/[0.06] bg-white/[0.03] px-5 py-2 text-sm text-gray-400">
